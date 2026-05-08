@@ -1,7 +1,7 @@
-## Set up SDK for building Doki
+## Set up SDK for building Usagi
 
 This is a codespace repository configured to install Android
-development tools (for building Doki app)
+development tools (for building Usagi app)
 
 ## Installed Software
 
@@ -14,7 +14,7 @@ development tools (for building Doki app)
 
 To import as a submodule use 'git submodule add'
 
-    git submodule add https://github.com/DokiApp/build-sdk .devcontainer
+    git submodule add https://github.com/UsagiApp/build-sdk .devcontainer
 
 In theory it is possible to add access to additional
 repositories within a codespace using 'customizations'
